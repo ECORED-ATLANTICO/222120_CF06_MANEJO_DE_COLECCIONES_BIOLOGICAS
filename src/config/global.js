@@ -1,19 +1,10 @@
 export default {
   global: {
-    Name: 'Nombre del recurso educativo',
-    Description: 'Descripción del RED',
-    imagenBannerPrincipal: '@/assets/curso/portada/banner-principal.svg',
+    Name: 'Principios de procesamiento e integridad de audio de registros biológicos',
+    Description:
+      'Este componente desarrolla procedimientos para recibir, organizar, procesar y verificar registros acústicos de biodiversidad. Aborda la identificación de señales, la información taxonómica, los estándares de metadatos y las características de los archivos de audio. Integra la conservación de originales, la documentación de cambios y los controles de calidad e integridad necesarios para preparar la preservación e incorporación de especímenes de audio a colecciones biológicas.',
+    imagenBannerPrincipal: '@/assets/curso/portada/banner-principal.png',
     fondoBannerPrincipal: '@/assets/curso/portada/fondo-banner-principal.png',
-    imagenesDecorativasBanner: [
-      {
-        clases: ['banner-principal-decorativo-1', 'd-none', 'd-lg-block'],
-        imagen: '@/assets/curso/portada/banner-principal-decorativo-1.svg',
-      },
-      {
-        clases: ['banner-principal-decorativo-2', 'd-none', 'd-lg-block'],
-        imagen: '@/assets/curso/portada/banner-principal-decorativo-2.svg',
-      },
-    ],
   },
   menuPrincipal: {
     menu: [
@@ -31,13 +22,43 @@ export default {
       {
         nombreRuta: 'tema1',
         numero: '1',
-        titulo: 'Tema 1',
+        titulo: 'Espécimen de audio',
         desarrolloContenidos: true,
         subMenu: [
           {
             numero: '1.1',
-            titulo: 'Subtema 1',
+            titulo: 'Características',
             hash: 't_1_1',
+          },
+          {
+            numero: '1.2',
+            titulo: 'Protocolos de descarga, estructuración y codificación',
+            hash: 't_1_2',
+          },
+          {
+            numero: '1.3',
+            titulo: 'Criterios de calidad',
+            hash: 't_1_3',
+          },
+          {
+            numero: '1.4',
+            titulo: 'Técnicas de identificación de señales',
+            hash: 't_1_4',
+          },
+          {
+            numero: '1.5',
+            titulo: 'Tipos de sistemas de información de biodiversidad',
+            hash: 't_1_5',
+          },
+          {
+            numero: '1.6',
+            titulo: 'Protocolos de codificación taxonómica',
+            hash: 't_1_6',
+          },
+          {
+            numero: '1.7',
+            titulo: 'Protocolos de incorporación y acceso',
+            hash: 't_1_7',
           },
         ],
       },
@@ -63,8 +84,20 @@ export default {
       {
         nombreRuta: 'tema5',
         numero: '5',
-        titulo: 'Tema 5',
+        titulo: 'Preservación e incorporación de especímenes de audio',
         desarrolloContenidos: true,
+        subMenu: [
+          {
+            numero: '5.1',
+            titulo: 'Estructuras de almacenamiento',
+            hash: 't_5_1',
+          },
+          {
+            numero: '5.2',
+            titulo: 'Documentación y criterios de incorporación',
+            hash: 't_5_2',
+          },
+        ],
       },
     ],
     subMenu: [

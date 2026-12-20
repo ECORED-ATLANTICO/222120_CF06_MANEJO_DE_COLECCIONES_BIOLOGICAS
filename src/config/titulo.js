@@ -1,1 +1,2 @@
-module.exports = 'Titulo del componente formativo'
+module.exports =
+  'Principios de procesamiento e integridad de audio de registros biológicos'
