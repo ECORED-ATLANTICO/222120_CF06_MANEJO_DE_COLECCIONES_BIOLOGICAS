@@ -66,13 +66,25 @@ export default {
       {
         nombreRuta: 'tema2',
         numero: '2',
-        titulo: 'Tema 2',
+        titulo: 'Información de colecciones biológicas',
         desarrolloContenidos: true,
+        subMenu: [
+          {
+            numero: '2.1',
+            titulo: 'Derechos y restricciones',
+            hash: 't_2_1',
+          },
+          {
+            numero: '2.2',
+            titulo: 'Estándares de información',
+            hash: 't_2_2',
+          },
+        ],
       },
       {
         nombreRuta: 'tema3',
         numero: '3',
-        titulo: 'Tema 3',
+        titulo: 'Información taxonómica de especímenes de audio',
         desarrolloContenidos: true,
       },
       {
