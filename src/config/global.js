@@ -166,14 +166,198 @@ export default {
   },
   glosario: [
     {
-      termino: 'Término',
-      significado: 'Definición',
+      termino: 'Anotación acústica',
+      significado:
+        'Delimitación o descripción de una señal dentro de un archivo, asociada a un intervalo, canal y otros atributos.',
+    },
+    {
+      termino: '<em>Audiovisual Core</em>',
+      significado:
+        'Estándar para describir recursos multimedia de biodiversidad y sus colecciones.',
+    },
+    {
+      termino: 'Bitácora de procesamiento',
+      significado:
+        'Registro de operaciones, parámetros, archivos de entrada y salida, versiones y responsables.',
+    },
+    {
+      termino: 'Canal',
+      significado:
+        'Secuencia de muestras de audio dentro de un archivo; su función debe documentarse.',
+    },
+    {
+      termino: 'Codificación',
+      significado:
+        'Forma de representar los datos de audio o regla documental para identificar recursos, según el contexto.',
+    },
+    {
+      termino: 'Copia de respaldo',
+      significado:
+        'Copia gestionada para recuperar información ante pérdida o alteración. Su recuperación debe comprobarse.',
+    },
+    {
+      termino: 'Corte de audio',
+      significado:
+        'Segmento derivado de una grabación cuya relación con el original debe conservarse.',
+    },
+    {
+      termino: '<em>Darwin Core</em>',
+      significado:
+        'Estándar de términos para organizar y compartir información de biodiversidad.',
+    },
+    {
+      termino: 'Detección candidata',
+      significado:
+        'Resultado que señala la posible presencia de un evento y requiere la validación definida por el estudio.',
+    },
+    {
+      termino: 'Espectrograma',
+      significado:
+        'Representación de frecuencia y tiempo que expresa la intensidad mediante una escala visual.',
+    },
+    {
+      termino: 'Formato contenedor',
+      significado:
+        'Estructura que organiza el contenido de un archivo y puede admitir diferentes codificaciones.',
+    },
+    {
+      termino: 'Identificador',
+      significado:
+        'Código o referencia que distingue un registro o recurso dentro del sistema definido.',
+    },
+    {
+      termino: 'Incorporación',
+      significado:
+        'Aceptación e ingreso de un registro a una colección mediante su procedimiento curatorial.',
+    },
+    {
+      termino: 'Integridad digital',
+      significado:
+        'Conservación verificable del contenido digital respecto de una referencia.',
+    },
+    {
+      termino: 'Manifiesto',
+      significado:
+        'Inventario que describe los archivos y relaciones de un paquete de entrega o preservación.',
+    },
+    {
+      termino: 'Metadatos',
+      significado:
+        'Información que describe el recurso, su contexto, sus responsables y las condiciones de obtención o uso.',
+    },
+    {
+      termino: 'Original',
+      significado:
+        'Archivo de captura conservado como evidencia de origen del procesamiento.',
+    },
+    {
+      termino: 'PCM',
+      significado:
+        'Codificación de audio mediante muestras digitales de amplitud; en el flujo descrito se verifica su forma sin compresión.',
+    },
+    {
+      termino: 'Preservación digital',
+      significado:
+        'Gestión para mantener información íntegra, disponible y comprensible a lo largo del tiempo.',
+    },
+    {
+      termino: 'Resumen criptográfico',
+      significado:
+        'Valor calculado sobre el contenido de un archivo para apoyar la detección de cambios al compararlo con una referencia.',
+    },
+    {
+      termino: 'Trazabilidad',
+      significado:
+        'Posibilidad de reconstruir el origen, las relaciones, las operaciones y el destino de un registro.',
+    },
+    {
+      termino: 'Versión',
+      significado:
+        'Estado identificado de un recurso o conjunto de datos en un momento del proceso.',
     },
   ],
   referencias: [
     {
-      referencia: 'REF',
-      link: 'LINK',
+      referencia:
+        'Astorga, F., Rodrigues, A., & Waller, J. (2024). <em>Sensitive species data generalization: Exploring risks, benefits and best practices</em>. GBIF Secretariat.',
+      link: 'https://doi.org/10.35035/doc-yr9g-nx02',
+    },
+    {
+      referencia:
+        'Audacity Team. (s. f.-a). <em>Digital audio fundamentals</em>. Audacity Manual.',
+      link: 'https://manual.audacityteam.org/man/digital_audio.html',
+    },
+    {
+      referencia:
+        'Audacity Team. (s. f.-b). <em>Noise reduction</em>. Audacity Manual.',
+      link: 'https://manual.audacityteam.org/man/noise_reduction.html',
+    },
+    {
+      referencia:
+        'Audacity Team. (s. f.-c). <em>Normalize</em>. Audacity Manual.',
+      link: 'https://manual.audacityteam.org/man/normalize.html',
+    },
+    {
+      referencia:
+        'Biodiversity Information Standards (TDWG). (s. f.-a). <em>Audiovisual Core</em>.',
+      link: 'https://ac.tdwg.org/',
+    },
+    {
+      referencia:
+        'Biodiversity Information Standards (TDWG). (s. f.-b). <em>Darwin Core quick reference guide</em>.',
+      link: 'https://dwc.tdwg.org/terms/',
+    },
+    {
+      referencia:
+        'Cornell Lab of Ornithology. (s. f.-a). <em>Manage files and data</em>. Macaulay Library.',
+      link: 'https://www.macaulaylibrary.org/manage-files-data/',
+    },
+    {
+      referencia:
+        'Cornell Lab of Ornithology. (s. f.-b). <em>Preparing sound recordings for upload to eBird and the Macaulay Library</em>. eBird Help Center.',
+      link: 'https://support.ebird.org/en/support/solutions/articles/48001064341-audio-preparation-and-upload-guidelines',
+    },
+    {
+      referencia: 'Cornell Lab of Ornithology. (s. f.-c). <em>Raven Pro</em>.',
+      link: 'https://www.ravensoundsoftware.com/software/raven-pro/',
+    },
+    {
+      referencia:
+        'GBIF Secretariat. (s. f.). <em>Data quality requirements: Occurrence datasets</em>.',
+      link: 'https://www.gbif.org/data-quality-requirements-occurrences',
+    },
+    {
+      referencia:
+        'Library of Congress. (2024, 23 de abril). <em>WAVE audio file format with LPCM audio</em>. Sustainability of Digital Formats.',
+      link: 'https://wwws.loc.gov/preservation/digital/formats/fdd/fdd000002.shtml',
+    },
+    {
+      referencia:
+        'National Digital Stewardship Alliance. (s. f.). <em>Levels of digital preservation</em>.',
+      link: 'https://www.ndsa.org/publications/levels-of-digital-preservation/',
+    },
+    {
+      referencia:
+        'National Institute of Standards and Technology. (2015). <em>Secure hash standard (SHS)</em> (FIPS PUB 180-4).',
+      link: 'https://doi.org/10.6028/NIST.FIPS.180-4',
+    },
+    {
+      referencia:
+        'Rainforest Connection. (s. f.). <em>What is pattern matching?</em> Arbimon Support.',
+      link: 'https://www.arbimon.org/support/arbimon/analyze/pattern-matching/what-is-pattern-matching/',
+    },
+    {
+      referencia: 'SiB Colombia. (s. f.-a). Biodiversidad para todos.',
+      link: 'https://biodiversidad.co/',
+    },
+    {
+      referencia:
+        'SiB Colombia. (s. f.-b). Política para la publicación de datos e información.',
+      link: 'https://biodiversidad.co/terminos-y-condiciones/politica-de-publicacion',
+    },
+    {
+      referencia: 'Xiph.Org Foundation. (s. f.). <em>FLAC documentation</em>.',
+      link: 'https://xiph.org/flac/documentation.html',
     },
   ],
   creditos: [
@@ -207,8 +391,8 @@ export default {
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
         {
-          nombre: 'Nombre responsable',
-          cargo: 'Nombre del rol',
+          nombre: 'María Fernanda Morales Angulo',
+          cargo: 'Evaluadora instruccional',
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
       ],
@@ -222,7 +406,7 @@ export default {
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
         {
-          nombre: 'Nombre responsable',
+          nombre: 'Fabio Fonseca Arguelles',
           cargo: 'Desarrollador <i>full stack</i>',
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
@@ -243,21 +427,21 @@ export default {
       autores: [
         {
           nombre: 'Luz Karime Amaya Cabra',
-          cargo: 'Evaluador de contenidos inclusivos y accesibles',
-          centro: 'Centro de Comercio y Servicios - Regional Atlántico',
-        },
-        {
-          nombre: 'Laura Daniela Burgos Rueda',
-          cargo: 'Evaluador de contenidos inclusivos y accesibles',
-          centro: 'Centro de Comercio y Servicios - Regional Atlántico',
-        },
-        {
-          nombre: 'Jonathan Adié Villafañe',
-          cargo: 'Validador y vinculador de recursos educativos digitales',
+          cargo: 'Evaluadora de contenidos inclusivos y accesibles',
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
         {
           nombre: 'Karine Isabel Ospino Fritz',
+          cargo: 'Evaluadora de contenidos inclusivos y accesibles',
+          centro: 'Centro de Comercio y Servicios - Regional Atlántico',
+        },
+        {
+          nombre: 'Laura Daniela Burgos Rueda',
+          cargo: 'Validadora y vinculadora de recursos educativos digitales',
+          centro: 'Centro de Comercio y Servicios - Regional Atlántico',
+        },
+        {
+          nombre: 'Luis',
           cargo: 'Validador y vinculador de recursos educativos digitales',
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },

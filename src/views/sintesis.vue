@@ -19,7 +19,7 @@
                 img(data-aos="fade-down-right", src="@/assets/curso/sintesis/3.png", alt="")
             .col-11
               p.mb-0 La preservación y la incorporación requieren estructuras de almacenamiento, copias verificadas y documentación que permita recuperar y comprender los archivos. Los controles de integridad digital se complementan con la revisión acústica, taxonómica y documental. La entrega y aceptación registradas fortalecen la trazabilidad y permiten al aprendiz apoyar la conservación y el uso científico de los especímenes de audio. 
-      .col-sm-6.col-lg-3
+      .col-sm-6.col-lg-3.d-none.d-lg-block
         figure
           img(data-aos="fade-down-right", src="@/assets/curso/sintesis/2.png", alt="")
     
