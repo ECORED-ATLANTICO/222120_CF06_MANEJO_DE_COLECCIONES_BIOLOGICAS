@@ -78,8 +78,20 @@ export default {
       {
         nombreRuta: 'tema4',
         numero: '4',
-        titulo: 'Tema 4',
+        titulo: 'Archivos de audio',
         desarrolloContenidos: true,
+        subMenu: [
+          {
+            numero: '4.1',
+            titulo: 'Formatos estandarizados',
+            hash: 't_4_1',
+          },
+          {
+            numero: '4.2',
+            titulo: 'Características técnicas',
+            hash: 't_4_2',
+          },
+        ],
       },
       {
         nombreRuta: 'tema5',
@@ -126,7 +138,7 @@ export default {
       {
         icono: 'fas fa-file-pdf',
         titulo: 'Descargar PDF',
-        download: 'downloads/dist.pdf',
+        download: 'downloads/222120_CF06_CFA.pdf',
       },
       {
         icono: 'fas fa-download',

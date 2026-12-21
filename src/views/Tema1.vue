@@ -326,7 +326,7 @@
         p.mb-0 Cuando varias personas anotan grabaciones de un mismo proyecto, necesitan acuerdos que permitan interpretar sus decisiones de manera consistente. Estos acuerdos pueden precisar qué se considera una unidad de anotación, cómo se delimitan los eventos y qué etiquetas se utilizan para sonidos superpuestos o de identificación incierta. Una unidad podría corresponder a una nota, una secuencia o un episodio completo, según el objetivo del estudio; por ello, debe definirse antes de iniciar la revisión del conjunto. 
 
     .bg-grad-sec-cont.p-4.py-3.rounded-4.mb-3
-      .row.justify-content-center.align-items-center.mb-3
+      .row.justify-content-center.align-items-center
         .col-lg-1.d-none.d-lg-block
           figure
             img(src='@/assets/curso/tema1/25.png', alt='')
