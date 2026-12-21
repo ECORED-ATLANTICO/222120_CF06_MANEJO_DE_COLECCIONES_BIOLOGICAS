@@ -123,7 +123,7 @@
             div.p-4
               p.mb-0 Contraste duración, canales y parámetros con el tamaño esperado. Una discrepancia es una señal para revisar, no una prueba aislada de corrupción. 
 
-    .bg-grad-sec-cont.p-4.py-3.rounded-4.mb-4
+    .bg-grad-sec-cont.p-4.py-3.rounded-4.mb-4.z-2
       .row.justify-content-center.align-items-center
         .col-lg-1.d-none.d-lg-block
           figure
