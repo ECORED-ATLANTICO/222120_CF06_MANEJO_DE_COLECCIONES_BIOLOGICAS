@@ -192,7 +192,7 @@
         figure
           img(data-aos="fade-down-right", src="@/assets/curso/tema5/9.png", alt="")
 
-    .row.justify-content-center.align-items-center.z-2
+    .row.justify-content-center.align-items-center.z-2.mb-5
       .col-lg-10.col-xl-8
         .bg-audio.rounded-4.p-4.py-3
           .row.align-items-center.justify-content-center
@@ -207,18 +207,33 @@
               figure
                 img.imgw-250.mb-4.mb-sm-0(src="@/assets/curso/common/mic.png", alt="")
 
+    .bloque-texto-g.bloque-texto-g--inverso.color-acento-contenido.p-3.p-sm-4.p-md-5.mb-5
+      .bloque-texto-g__img(
+        :style="{'background-image': `url(${require_src('@/assets/curso/tema5/10.png')})`}"
+      )
+      .bloque-texto-g__texto.p-4
+        p.mb-0 La incorporación requiere una revisión del conjunto y una aceptación documentada. Mantener separados los estados de entrega, revisión, aceptación y publicación permite conocer el avance real del trámite y conservar las responsabilidades de cada participante. 
 
+    .row.justify-content-center.align-items-center.mb-4.mb-lg-5
+      .col-sm-6.col-lg-3.d-none.d-lg-block
+        figure
+          img.mb-4.mb-lg-0(src="@/assets/curso/tema5/11.png", alt="" data-aos="zoom-in-down")
+      .col-lg-9
+        p El procesamiento y la verificación de especímenes de audio integran decisiones técnicas, documentales y curatoriales. Conservar originales, registrar cambios, reconocer incertidumbres y comprobar la recuperación permite al aprendiz apoyar una gestión responsable de las colecciones y mantener evidencia útil para la investigación y la conservación de la biodiversidad. 
+        .bg-grad-sec-cont.p-4.py-3.rounded-4
+          p.mb-0 La preservación y la incorporación de especímenes de audio requieren mantener un conjunto organizado de archivos, metadatos y evidencias de verificación. Las estructuras de almacenamiento, las copias independientes y las pruebas de recuperación permiten comprobar que la información continúe disponible, mientras que la documentación de entrega facilita su revisión curatorial. El aprendiz debe atender las observaciones, registrar el estado del trámite y conservar las constancias e identificadores asignados por la colección. Este seguimiento permite distinguir una entrega realizada de una incorporación aceptada y establece las condiciones para que los registros puedan localizarse, comprenderse y utilizarse a lo largo del tiempo. 
+    
+    .row.justify-content-center.align-items-center.mb-4
+      .col-lg-1.d-none.d-lg-block
+        figure
+          img.mb-4.mb-lg-0(src="@/assets/curso/tema5/12.svg", alt="" data-aos="zoom-in-down")
+      .col-lg-11
+        p.mb-0 El desarrollo de este componente permite integrar el procesamiento, la documentación y la verificación de especímenes de audio como responsabilidades complementarias. Conservar los originales, identificar señales con evidencia, aplicar estándares de información y comprobar las condiciones de almacenamiento son prácticas que sostienen la trazabilidad del trabajo.  
 
-
-
-
-
-
-
-
-
-
-
+    .row.justify-content-center.mb-4
+      .col-lg-10
+        .cajon.color-acento-contenido.p-4
+          p.mb-0 Su aplicación requiere rigor técnico, reconocimiento de las incertidumbres y comunicación con los responsables de la colección. A partir de estos aprendizajes, el aprendiz cuenta con criterios para apoyar la preparación e incorporación de registros acústicos, documentar decisiones y reconocer situaciones que requieren revisión especializada, contribuyendo a la conservación y al uso científico de la información sobre biodiversidad. 
 
 
 </template>

@@ -454,7 +454,7 @@
     .row.justify-content-center.mb-4
       .col-lg-10
         .cajon.color-acento-contenido.p-4
-          p Si un protocolo utiliza abreviaturas del género y del epíteto para una etiqueta de anotación, conserve la regla y su versión. Esa abreviatura puede producir coincidencias entre nombres y no reemplaza el identificador del registro. Darwin Core aporta términos para los datos taxonómicos; no impone un código universal de seis letras para los archivos (TDWG, s. f.-b). 
+          p.mb-0 Si un protocolo utiliza abreviaturas del género y del epíteto para una etiqueta de anotación, conserve la regla y su versión. Esa abreviatura puede producir coincidencias entre nombres y no reemplaza el identificador del registro. Darwin Core aporta términos para los datos taxonómicos; no impone un código universal de seis letras para los archivos (TDWG, s. f.-b). 
 
     .titulo-sexto.color-acento-contenido.mb-4.z-2
       h5 Tabla 4.
@@ -551,28 +551,7 @@
       )
       .bloque-texto-g__texto.p-4
         p.mb-0 La gestión de un espécimen de audio requiere conservar la relación entre la grabación, sus anotaciones y los metadatos que explican su origen. La descarga verificada, la codificación consistente y la identificación sustentada de las señales permiten organizar registros que puedan consultarse y revisarse posteriormente. En este proceso, el aprendiz debe reconocer las limitaciones de cada archivo, documentar las intervenciones y diferenciar los estados de preparación, revisión y aceptación por parte de la colección. Estas prácticas mantienen la trazabilidad del registro y proporcionan una base para su procesamiento, preservación y uso científico. 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-      
+   
 
 </template>
 
